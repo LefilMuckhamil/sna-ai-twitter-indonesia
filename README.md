@@ -28,3 +28,4 @@ Penelitian ini memetakan interaksi antar-pengguna berdasarkan sebutan (_@mention
 
 Data sudah disediakan jadi bisa diambil secara gratis dan open source
 ```
+dan data terbuka bisa dicari di x
